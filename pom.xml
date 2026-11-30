@@ -16,6 +16,14 @@
     <version>1.0.0</version>
     <name>compras-cotacoes</name>
     <description>Sistema de Gestão de Compras e Cotações</description>
+    <url>https://github.com/devraphaeldiniz/gestao-compras-cotacoes</url>
+
+    <licenses>
+        <license>
+            <name>MIT License</name>
+            <url>https://opensource.org/licenses/MIT</url>
+        </license>
+    </licenses>
 
     <properties>
         <java.version>21</java.version>

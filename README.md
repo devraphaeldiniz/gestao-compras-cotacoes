@@ -1,6 +1,7 @@
 # Sistema de Gestão de Compras e Cotações
 
 [![CI](https://github.com/devraphaeldiniz/gestao-compras-cotacoes/actions/workflows/ci.yml/badge.svg)](https://github.com/devraphaeldiniz/gestao-compras-cotacoes/actions/workflows/ci.yml)
+[![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](LICENSE)
 
 API REST em **Java 21 + Spring Boot 4** que automatiza o ciclo de compras de reposição. O fluxo:
 
@@ -388,3 +389,7 @@ Listagens aceitam `pagina` (base 0) e `tamanho` (máx. 100). Perfil mínimo: **C
 | `PATCH` | `/api/pedidos-compra/{id}/cancelar` | A | `200` encerra o saldo não recebido |
 | `GET` | `/api/pedidos-compra/{id}/historico` | todos | `200` |
 | `GET` | `/actuator/health` · `/actuator/prometheus` | público · ADM | `200` |
+
+## Licença
+
+Distribuído sob a licença MIT. Veja [LICENSE](LICENSE).
